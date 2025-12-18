@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Zoom SDK AAR files (download separately)
+app/libs/*.aar
+app/libs/*.jar
+
+# =============================================================================
+# Sensitive files - NEVER commit these
+# =============================================================================
+
+# Environment variables with secrets
+.env
+
+# Device configuration with meeting credentials and JWT token
+app/src/main/assets/device_config.json
+
+# Gradle secrets properties
+secrets.properties
+
+# Generated files with secrets
+scripts/wifi_qr.png

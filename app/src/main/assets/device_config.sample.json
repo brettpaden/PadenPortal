@@ -1,0 +1,13 @@
+{
+  "zoom": {
+    "jwt_token": "PASTE_YOUR_JWT_TOKEN_HERE",
+    "meeting_id": "YOUR_MEETING_ID",
+    "password": "YOUR_MEETING_PASSWORD",
+    "display_name": "Portal Display Name"
+  },
+  "app": {
+    "device_name": "Paden Portal Device",
+    "auto_join_on_ready": false
+  }
+}
+

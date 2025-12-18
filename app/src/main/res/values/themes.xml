@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    <!-- Base application theme -->
+    <style name="Theme.PadenPortal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dim</item>
+        <item name="colorOnSecondary">@color/primary_dark</item>
+        
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        
+        <!-- Global Orbitron font -->
+        <item name="android:fontFamily">@font/orbitron</item>
+        <item name="fontFamily">@font/orbitron</item>
+    </style>
+    
+    <!-- Fullscreen theme for QR scanner and Zoom meeting -->
+    <style name="Theme.PadenPortal.Fullscreen" parent="Theme.PadenPortal">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        
+        <!-- Immersive mode styling -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    
+    <!-- Large circular button style for BEGIN TRANSMISSION -->
+    <style name="Widget.PadenPortal.Button.Transmission" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="cornerRadius">100dp</item>
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/primary_dark</item>
+        <item name="android:padding">32dp</item>
+        <item name="elevation">8dp</item>
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+    </style>
+    
+    <!-- Action button style for Connect screen -->
+    <style name="Widget.PadenPortal.Button.Action" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">@color/accent</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:padding">20dp</item>
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+    </style>
+    
+    <!-- Call control button style -->
+    <style name="Widget.PadenPortal.Button.CallControl" parent="Widget.MaterialComponents.Button.Icon">
+        <item name="iconSize">32dp</item>
+        <item name="iconTint">@color/text_primary</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="backgroundTint">@color/surface_elevated</item>
+    </style>
+    
+    <!-- End call button style -->
+    <style name="Widget.PadenPortal.Button.EndCall" parent="Widget.PadenPortal.Button.CallControl">
+        <item name="backgroundTint">@color/end_call</item>
+    </style>
+
+</resources>

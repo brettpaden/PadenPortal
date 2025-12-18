@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".ui.ZoomMeetingActivity">
+
+    <!-- Video Container - Full screen -->
+    <FrameLayout
+        android:id="@+id/video_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Self View (Picture-in-Picture style) - Draggable, Lower Right -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/self_view_card"
+        android:layout_width="180dp"
+        android:layout_height="135dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="120dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/black"
+        app:cardCornerRadius="12dp"
+        app:strokeColor="@color/accent"
+        app:strokeWidth="2dp"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:visibility="visible">
+
+        <!-- Video container with clipping for rounded corners -->
+        <FrameLayout
+            android:id="@+id/self_view_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_self_view_clip"
+            android:clipToOutline="true"
+            android:outlineProvider="background" />
+
+        <!-- Dismiss button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dismiss_self_view"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            app:icon="@drawable/ic_close"
+            app:iconSize="16dp"
+            app:iconTint="@color/white"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="16dp"
+            app:backgroundTint="#80000000" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Connecting overlay -->
+    <LinearLayout
+        android:id="@+id/connecting_overlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#CC0A1628"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            app:indicatorColor="@color/accent"
+            app:trackColor="@color/surface_elevated"
+            app:indicatorSize="64dp" />
+
+        <TextView
+            android:id="@+id/text_connecting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/call_connecting"
+            android:textColor="@color/accent"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/orbitron_bold" />
+
+    </LinearLayout>
+
+    <!-- Control bar at bottom (will auto-hide) -->
+    <LinearLayout
+        android:id="@+id/control_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@drawable/bg_control_bar"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Mute Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_mute"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@string/btn_mute"
+            app:icon="@drawable/ic_mic"
+            app:iconSize="32dp"
+            app:iconTint="@color/text_primary"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="36dp"
+            app:backgroundTint="@color/surface_elevated" />
+
+        <View
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+
+        <!-- Camera Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_camera"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@string/btn_camera"
+            app:icon="@drawable/ic_videocam"
+            app:iconSize="32dp"
+            app:iconTint="@color/text_primary"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="36dp"
+            app:backgroundTint="@color/surface_elevated" />
+
+        <View
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+
+        <!-- Flip Camera Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_flip_camera"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@string/btn_flip_camera"
+            app:icon="@drawable/ic_flip_camera"
+            app:iconSize="32dp"
+            app:iconTint="@color/text_primary"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="36dp"
+            app:backgroundTint="@color/surface_elevated" />
+
+        <View
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+
+        <!-- Preview/Self-View Toggle Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_preview"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@string/btn_preview"
+            app:icon="@drawable/ic_preview"
+            app:iconSize="32dp"
+            app:iconTint="@color/text_primary"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="36dp"
+            app:backgroundTint="@color/surface_elevated" />
+
+        <View
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+
+        <!-- End Call Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_end_call"
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@string/btn_end_call"
+            app:icon="@drawable/ic_call_end"
+            app:iconSize="32dp"
+            app:iconTint="@color/white"
+            app:iconGravity="textStart"
+            app:iconPadding="0dp"
+            app:cornerRadius="36dp"
+            app:backgroundTint="@color/end_call" />
+
+    </LinearLayout>
+
+    <!-- Status label at top (will auto-hide with controls) -->
+    <TextView
+        android:id="@+id/text_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:padding="12dp"
+        android:background="@drawable/bg_status_label"
+        android:text="@string/call_title"
+        android:textColor="@color/accent"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:fontFamily="@font/orbitron_bold"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

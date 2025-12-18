@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tag IDs for view tags -->
+    <item name="click_sound_listener_tag" type="id" />
+</resources>
+

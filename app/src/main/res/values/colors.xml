@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette - Deep space blue with electric accents -->
+    <color name="primary">#0A1628</color>
+    <color name="primary_dark">#050D18</color>
+    <color name="primary_light">#1A2D4A</color>
+    
+    <!-- Accent colors - Electric cyan/teal -->
+    <color name="accent">#00E5CC</color>
+    <color name="accent_bright">#00FFE5</color>
+    <color name="accent_dim">#00B8A3</color>
+    
+    <!-- Secondary accent - Warm amber for calls/actions -->
+    <color name="secondary_accent">#FF9500</color>
+    <color name="warning">#FF6B35</color>
+    <color name="danger">#FF3B5C</color>
+    <color name="success">#00D68F</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A8B8D0</color>
+    <color name="text_muted">#5A6B8A</color>
+    
+    <!-- Surface colors -->
+    <color name="surface">#0F1E32</color>
+    <color name="surface_elevated">#162942</color>
+    <color name="surface_overlay">#1F3654</color>
+    
+    <!-- Button states -->
+    <color name="button_active">#00E5CC</color>
+    <color name="button_pressed">#00B8A3</color>
+    <color name="button_disabled">#2A3D5A</color>
+    
+    <!-- Call controls -->
+    <color name="mute_active">#FF3B5C</color>
+    <color name="camera_off">#FF9500</color>
+    <color name="end_call">#FF2D55</color>
+    <color name="back_camera_active">#5856D6</color>
+    
+    <!-- Glow effects -->
+    <color name="glow_cyan">#4000E5CC</color>
+    <color name="glow_pulse">#8000FFE5</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

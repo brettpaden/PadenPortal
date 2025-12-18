@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Paden Portal</string>
+    
+    <!-- Connect Screen -->
+    <string name="connect_title">CONNECT TO NETWORK</string>
+    <string name="connect_title_change">CONNECT TO A DIFFERENT NETWORK</string>
+    <string name="btn_scan_qr">SCAN WIFI\nQR CODE</string>
+    <string name="btn_manual_wifi">CHOOSE WIFI\nMANUALLY</string>
+    <string name="wifi_connected">Connected to wifi</string>
+    <string name="wifi_connected_to">Connected to %1$s</string>
+    <string name="wifi_not_connected">Not connected to wifi</string>
+    <string name="connected_mobile_data">Connected (Mobile Data)</string>
+    
+    <!-- QR Scanner -->
+    <string name="qr_scanner_title">SCAN WIFI QR CODE</string>
+    <string name="qr_scanner_hint">Position the QR code within the frame</string>
+    <string name="qr_invalid">Invalid wifi QR code</string>
+    <string name="qr_found">Wifi network found</string>
+    <string name="qr_connect_prompt">Connect to: %1$s</string>
+    <string name="btn_connect">CONNECT</string>
+    <string name="btn_cancel">CANCEL</string>
+    
+    <!-- Ready Screen -->
+    <string name="ready_title">READY</string>
+    <string name="ready_subtitle">System initialized and connected</string>
+    <string name="btn_begin_transmission">BEGIN\nTRANSMISSION</string>
+    <string name="connecting_zoom">Connecting to transmission…</string>
+    
+    <!-- Call Screen -->
+    <string name="call_title">TRANSMISSION ACTIVE</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_unmute">Unmute</string>
+    <string name="btn_camera">Camera</string>
+    <string name="btn_camera_off">Camera Off</string>
+    <string name="btn_flip_camera">Flip Camera</string>
+    <string name="btn_preview">Preview</string>
+    <string name="btn_end_call">End</string>
+    <string name="call_ended">Transmission ended</string>
+    <string name="call_connecting">Establishing connection…</string>
+    <string name="call_reconnecting">Reconnecting…</string>
+    
+    <!-- Errors -->
+    <string name="error_camera_permission">Camera permission required</string>
+    <string name="error_audio_permission">Microphone permission required</string>
+    <string name="error_zoom_init">Failed to initialize connection</string>
+    <string name="error_zoom_join">Failed to join transmission</string>
+    <string name="error_no_internet">No internet connection</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">Camera access is needed to scan QR codes and for video calls</string>
+    <string name="permission_audio_rationale">Microphone access is needed for audio during calls</string>
+    <string name="btn_grant_permission">GRANT PERMISSION</string>
+    <string name="btn_open_settings">OPEN SETTINGS</string>
+</resources>
